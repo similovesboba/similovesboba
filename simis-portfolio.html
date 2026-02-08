@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simi's Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ffc9dd 0%, #ffe5f0 100%);
+            color: #5a4a4a;
+            line-height: 1.6;
+        }
+
+        header {
+            background: rgba(255, 182, 209, 0.9);
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            color: #d94f8c;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #8a6d7d;
+        }
+
+        nav {
+            background: #ffb6d1;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #d94f8c;
+            font-weight: 600;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            background: #ffc9dd;
+            transform: translateY(-2px);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        section {
+            background: rgba(255, 255, 255, 0.8);
+            margin: 2rem 0;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 8px 16px rgba(255, 182, 209, 0.3);
+        }
+
+        section h2 {
+            color: #d94f8c;
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 3px solid #ffc9dd;
+            padding-bottom: 0.5rem;
+        }
+
+        .about-content {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .profile-photo {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #ffb6d1, #ffc9dd);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .skill-card {
+            background: linear-gradient(135deg, #ffe5f0, #fff0f7);
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+            border: 2px solid #ffc9dd;
+            transition: transform 0.3s ease;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(255, 182, 209, 0.4);
+        }
+
+        .skill-card h3 {
+            color: #d94f8c;
+            margin-bottom: 0.5rem;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 1rem;
+        }
+
+        .project-card {
+            background: linear-gradient(135deg, #fff0f7, #ffffff);
+            padding: 1.5rem;
+            border-radius: 10px;
+            border: 2px solid #ffb6d1;
+            transition: all 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(255, 182, 209, 0.4);
+        }
+
+        .project-card h3 {
+            color: #d94f8c;
+            margin-bottom: 1rem;
+        }
+
+        .contact-info {
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        .contact-info a {
+            color: #d94f8c;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background: #ffb6d1;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+            color: #8a6d7d;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .about-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav ul {
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Simi's Portfolio</h1>
+        <p>Creative | Passionate | Innovative</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="profile-photo">S</div>
+                <div class="about-text">
+                    <p>Hello! I'm Simi, a passionate professional dedicated to creating amazing experiences and bringing ideas to life. With a blend of creativity and technical skills, I love tackling new challenges and learning every day.</p>
+                    <p style="margin-top: 1rem;">I believe in the power of collaboration, innovation, and continuous growth. Let's create something wonderful together!</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>💻 Web Development</h3>
+                    <p>HTML, CSS, JavaScript</p>
+                </div>
+                <div class="skill-card">
+                    <h3>🎨 Design</h3>
+                    <p>UI/UX, Graphic Design</p>
+                </div>
+                <div class="skill-card">
+                    <h3>📱 Digital Marketing</h3>
+                    <p>Social Media, Content Creation</p>
+                </div>
+                <div class="skill-card">
+                    <h3>✍️ Communication</h3>
+                    <p>Writing, Presentations</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3>Project One</h3>
+                    <p>SERENE by Simi (Lip Gloss Brand)
+Built and developed a beauty brand from idea stage
+Defined the brand identity (name, slogan “Serenity in Every Swipe”, aesthetic, collections like A Berry Summer)
+Made content, magazine covers, graphic designs and so much more.
+Planned product launches, pricing, promotion, and audience positioning.
+It shows branding, planning, consistency, and creative decision-making, all very relevant to a media team.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Project Two</h3>
+                    <p>Mosimi Productions / Mosimi Studios (Youth Media Platform)
+
+Created the concept for a Brat TV style platform targeted at young people
+
+Developed show ideas, formats, and overall creative direction
+
+Defined the tone, values, and type of content the platform would produce
+
+This is straight-up media planning and creative development, even without execution yet.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Project Three</h3>
+                    <p>A Original Story & Character Development Projects
+
+Created multiple original characters and story universes (Nigerian, youth-focused, faith-conscious)
+
+Planned character arcs, themes, and narratives
+
+Structured stories for films, series, and books
+
+This shows storytelling planning, concept development, and creative thinking key media-team skills.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <div class="contact-info">
+                <p>I'd love to hear from you! Feel free to reach out.</p>
+                <p style="margin-top: 1rem;">
+                    📧 Email: <a href="mailto:mosimiakinsiku@gmail.com">simi@example.com</a>
+                </p>
+                <p style="margin-top: 0.5rem;">
+                    💼 Phone number: <a href="#">+234 903 000 7888</a>
+                </p>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Simi's Portfolio. All rights reserved.</p>
+    </footer>
+</body>
+</html>
